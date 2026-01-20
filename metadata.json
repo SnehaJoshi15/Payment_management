@@ -1,0 +1,5 @@
+{
+  "name": "Member Payment Tracker",
+  "description": "A comprehensive administration dashboard to manage member details, track payment statuses, and record transaction amounts with AI-powered financial insights.",
+  "requestFramePermissions": []
+}
